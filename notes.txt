@@ -1,0 +1,6 @@
+My Agentic AI Learning Notes
+
+1. LLM stands for Large Language Model.
+2. Tool calling connects LLMs with external functions.
+3. Python executes the requested functions.
+4. The tool result is returned to the LLM.
